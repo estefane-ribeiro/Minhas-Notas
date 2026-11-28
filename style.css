@@ -320,10 +320,6 @@ ul li:last-child {
   border: transparent;
 }
 
-ul li p {
-  text-transform: capitalize;
-}
-
 .nota {
   display: flex;
   gap: 20px;
@@ -405,6 +401,12 @@ section {
 }
 .cor-branco {
   background: #fff;
+}
+.cor-branco h3 {
+  color: var(--escuro);
+}
+.cor-branco p {
+  color: var(--escuro);
 }
 
 #cor6 {

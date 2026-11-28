@@ -20,30 +20,38 @@ app.use(express.json()); // middleware
 let notas: Nota[] = [
   {
     id: 1,
-    titulo: "Aplicação fullStack de notas",
+    titulo: "Resolver lista de exercícios",
     corpo:
-      "Essa foi a atividade passada pela professora, onde pela primeira vez integramos o front-end com o back-end.",
+      "Praticar questões do tema da semana sem consulta e anotar dúvidas para levar à aula.",
     concluida: false,
     cor: "branco",
   },
   {
     id: 2,
-    titulo: "Aplicação fullStack de notas",
+    titulo: "Resumir capítulo de livro",
     corpo:
-      "Essa foi a atividade passada pela professora, onde pela primeira vez integramos o front-end com o back-end.",
+      "Ler o texto, destacar ideias principais e escrever um resumo de até uma página para revisar antes da prova.",
     concluida: false,
     cor: "branco",
   },
   {
     id: 3,
-    titulo: "Aplicação fullStack de notas",
+    titulo: "Organizar compras da semana",
     corpo:
-      "Essa foi a atividade passada pela professora, onde pela primeira vez integramos o front-end com o back-end.",
+      "Listar itens necessários por categoria e comparar preços no mercado local para controlar os gastos.",
+    concluida: false,
+    cor: "branco",
+  },
+  {
+    id: 3,
+    titulo: "Separar documentos importantes",
+    corpo:
+      "Digitalizar contas e comprovantes em pasta na nuvem e guardar os originais para facilitar consultas futuras.",
     concluida: false,
     cor: "branco",
   },
 ];
-let proximoId = 4;
+let proximoId = 5;
 
 // ver notas
 app.get("/notas", (req, res) => {
