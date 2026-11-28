@@ -6,22 +6,26 @@
 
 :root {
   --bg-background:
-    radial-gradient(ellipse at center, #fff 0%, #d8bfd8 50%, #c8a2c8 100%),
-    #d8bfd8;
+    radial-gradient(ellipse at center, #fbf8ff 50%, #dccbf5 100%), #d8bfd8;
   --bg-secondary: #fff;
-  --text: #333;
+  --text: #2e2440;
+  --titulo: linear-gradient(135deg, #a38cc6 0%, #6e5a93 100%);
+  --claro: #d8d5de;
+  --escuro: #6f6385;
 }
 
 body.dark-mode {
-  --bg-background: #101828;
+  --bg-background:
+    radial-gradient(ellipse at center, #6f6385 10%, #2e2440 100%), #d8bfd8;
   --bg-secondary: #1e2939;
-  --text: #fff;
+  --text: #eee9f7;
+  --titulo: linear-gradient(135deg, #eee9f7 0%, #7a68a3 100%);
 }
 
 body {
   width: 100vw;
   min-height: 100vh;
-  background: #f0e4f0;
+  background: var(--bg-background);
   color: var(--text);
   font-family: "Lucida Sans", "Lucida Sans Regular", sans-serif;
   position: relative;
@@ -34,13 +38,7 @@ body {
 }
 
 h2 {
-  background: linear-gradient(
-    180deg,
-    #d8bfd8 0%,
-    #c8a2c8 33%,
-    #ae98aa 67%,
-    #86608e 100%
-  );
+  background: var(--titulo);
   background-clip: text;
   color: transparent;
   font-size: 1.5rem;
@@ -53,13 +51,7 @@ button {
 
 .novaNota {
   padding: 10px 20px;
-  background: linear-gradient(
-    180deg,
-    #d8bfd8 0%,
-    #c8a2c8 33%,
-    #ae98aa 67%,
-    #86608e 100%
-  );
+  background: var(--titulo);
   border-radius: 8px;
   border: none;
   cursor: pointer;
@@ -253,10 +245,13 @@ button[type="submit"]:hover {
     #86608e 100%
   );
   border: none;
+  transition: 0.3s;
 }
 
 .btn-fechar:hover {
   filter: contrast(1.2);
+  transform: scale(1.05);
+  color: var(--claro);
 }
 
 .btn-deletar,
@@ -271,12 +266,12 @@ button[type="submit"]:hover {
 .btn-deletar svg,
 .btn-editar svg {
   width: 100%;
-  stroke: var(--text) !important;
+  stroke: var(--escuro) !important;
 }
 
 .btn-deletar svg:hover,
 .btn-editar svg:hover {
-  stroke: #86608e !important;
+  stroke: var(--text) !important;
 }
 
 #app-estado ul {
@@ -302,6 +297,10 @@ ul li {
   font-size: 14px;
   box-shadow: 0px 0px 8px 1px rgba(0, 0, 0, 0.2);
   max-width: 400px;
+  transition: 0.3s;
+}
+ul li:hover {
+  transform: translateY(-5px);
 }
 
 .controls {
@@ -310,13 +309,7 @@ ul li {
 
 ul li h3,
 form h3 {
-  background: linear-gradient(
-    180deg,
-    #d8bfd8 0%,
-    #c8a2c8 33%,
-    #ae98aa 67%,
-    #86608e 100%
-  );
+  background: var(--titulo);
   background-clip: text;
   color: transparent;
   font-size: 1.5rem;
@@ -337,11 +330,17 @@ ul li p {
 }
 
 li:has(.nota.concluida) {
-  background: #eee;
+  background: var(--claro);
+  color: var(--escuro);
+}
+ul li:has(.nota.concluida) h3 {
+  text-decoration: line-through;
+  color: var(--escuro);
 }
 
 .nota.concluida p {
   text-decoration: line-through;
+  color: var(--escuro);
 }
 
 input[type="checkbox"] {
@@ -352,7 +351,9 @@ input[type="checkbox"] {
 
 section {
   font-size: 14px;
-  color: #7a7a7a;
+  color: var(--text);
+  display: flex;
+  justify-content: space-between;
 }
 
 .cor-amarelo {

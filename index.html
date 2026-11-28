@@ -11,8 +11,14 @@
     <button class="btn-mode"><img src="./imgs/lua.svg" alt="Modo" /></button>
     <button class="novaNota">Nova Tarefa</button>
     <section>
-      Notas: <span id="qtd-notas">3</span> Finalizadas:
-      <span id="qtd-finalizadas">0</span>
+      <div>
+        <strong>Notas:</strong>
+        <span id="qtd-notas">3</span>
+      </div>
+      <div>
+        <strong>Finalizadas:</strong>
+        <span id="qtd-finalizadas">0</span>
+      </div>
     </section>
     <div class="modal">
       <form id="form-produto">
@@ -38,7 +44,10 @@
         <div>
           <label for="cor1">Escolha a cor da nota</label>
           <div class="paleta-cores">
-            <input type="radio" name="cor" id="cor1" value="rosa" checked />
+            <input type="radio" name="cor" id="cor6" value="branco" checked />
+            <label for="cor6" style="--cor: #fff"></label>
+
+            <input type="radio" name="cor" id="cor1" value="rosa" />
             <label for="cor1" style="--cor: #ffd6e7"></label>
 
             <input type="radio" name="cor" id="cor2" value="lilas" />
@@ -52,9 +61,6 @@
 
             <input type="radio" name="cor" id="cor5" value="amarelo" />
             <label for="cor5" style="--cor: #ffe4b5"></label>
-
-            <input type="radio" name="cor" id="cor6" value="branco" />
-            <label for="cor6" style="--cor: #fff"></label>
           </div>
         </div>
         <button type="submit">

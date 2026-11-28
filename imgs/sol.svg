@@ -1,11 +1,11 @@
 <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M32 24C32 28.4183 28.4183 32 24 32C19.5817 32 16 28.4183 16 24C16 19.5817 19.5817 16 24 16C28.4183 16 32 19.5817 32 24Z" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
-<path d="M24 4V8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
-<path d="M24 40V44" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
-<path d="M9.86011 9.85999L12.6801 12.68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
-<path d="M35.3201 35.3201L38.1401 38.1401" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
-<path d="M4 24H8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
-<path d="M40 24H44" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
-<path d="M12.6801 35.3201L9.86011 38.1401" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
-<path d="M38.1401 9.85999L35.3201 12.68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M24 4V8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#eee9f7"/>
+<path d="M24 40V44" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#eee9f7"/>
+<path d="M9.86011 9.85999L12.6801 12.68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#eee9f7"/>
+<path d="M35.3201 35.3201L38.1401 38.1401" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#eee9f7"/>
+<path d="M4 24H8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#eee9f7"/>
+<path d="M40 24H44" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#eee9f7"/>
+<path d="M12.6801 35.3201L9.86011 38.1401" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#eee9f7"/>
+<path d="M38.1401 9.85999L35.3201 12.68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#eee9f7"/>
 </svg>
