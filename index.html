@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>ToDo List</title>
+  </head>
+  <body>
+    <h2>Minhas Notas</h2>
+    <button class="btn-mode"><img src="./imgs/lua.svg" alt="Modo" /></button>
+    <button class="novaNota">Nova Tarefa</button>
+    <section>
+      Notas: <span id="qtd-notas">3</span> Finalizadas:
+      <span id="qtd-finalizadas">0</span>
+    </section>
+    <div class="modal">
+      <form id="form-produto">
+        <h3 id="modal-titulo">Crie uma nova nota</h3>
+        <div>
+          <label for="titulo">Título</label>
+          <input
+            type="text"
+            id="titulo"
+            placeholder="Adicione sua titulo"
+            required
+          />
+        </div>
+        <div>
+          <label for="corpo">Descrição</label>
+          <textarea
+            id="corpo"
+            placeholder="Adicione sua nota"
+            required
+            rows="4"
+          ></textarea>
+        </div>
+        <div>
+          <label for="cor1">Escolha a cor da nota</label>
+          <div class="paleta-cores">
+            <input type="radio" name="cor" id="cor1" value="rosa" checked />
+            <label for="cor1" style="--cor: #ffd6e7"></label>
+
+            <input type="radio" name="cor" id="cor2" value="lilas" />
+            <label for="cor2" style="--cor: #dda0dd"></label>
+
+            <input type="radio" name="cor" id="cor3" value="azul" />
+            <label for="cor3" style="--cor: #b0c4de"></label>
+
+            <input type="radio" name="cor" id="cor4" value="verde" />
+            <label for="cor4" style="--cor: #98fb98"></label>
+
+            <input type="radio" name="cor" id="cor5" value="amarelo" />
+            <label for="cor5" style="--cor: #ffe4b5"></label>
+
+            <input type="radio" name="cor" id="cor6" value="branco" />
+            <label for="cor6" style="--cor: #fff"></label>
+          </div>
+        </div>
+        <button type="submit">
+          <img src="./imgs/mais.svg" /><span id="texto-botao">Adicionar</span>
+        </button>
+        <button class="btn-fechar" type="button">X</button>
+      </form>
+    </div>
+    <div id="app-estado"></div>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
