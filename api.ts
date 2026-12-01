@@ -1,5 +1,3 @@
-import { response } from "express";
-
 export type Cor = "rosa" | "lilas" | "azul" | "verde" | "amarelo" | "branco";
 
 export interface Nota {
@@ -21,8 +19,8 @@ export async function listarNotas(): Promise<Nota[]> {
   return response.json();
 }
 
-// cadastrar novas notas
-export async function criarNota(nota: Nota): Promise<Nota> {
+// cadastrar notas
+export async function criarNota(nota: NovaNota): Promise<Nota> {
   const response = await fetch(URL_BASE, {
     method: "POST",
     headers: { "Content-Type": "application/json" },

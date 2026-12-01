@@ -6,7 +6,7 @@ export async function listarNotas() {
         throw new Error("Erro ao listar notas");
     return response.json();
 }
-// cadastrar novas notas
+// cadastrar notas
 export async function criarNota(nota) {
     const response = await fetch(URL_BASE, {
         method: "POST",
